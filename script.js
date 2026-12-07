@@ -12,7 +12,7 @@ const boton3 = document.getElementById("re");
 
 if (boton3) {
     boton3.addEventListener("click", function() {
-        window.location.href = "registro.php";
+        window.location.href = "registro.html";
     });
 }
 
